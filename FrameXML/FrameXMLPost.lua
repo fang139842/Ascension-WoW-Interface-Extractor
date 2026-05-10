@@ -1,0 +1,2 @@
+﻿ReadCustomWTF = nil
+WriteCustomWTF = nil
